@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Secrets - never commit real API keys
+.env
+
+# Jupyter / editors
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# Streamlit local secrets
+.streamlit/secrets.toml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# NOTE: data/ is committed on purpose so the dashboard runs immediately after cloning.
